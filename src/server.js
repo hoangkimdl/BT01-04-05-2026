@@ -17,9 +17,9 @@ initWebRoutes(app);
 
 connectDB();
 
-let port = process.env.PORT || 6969;
+// start server on fixed port 8088 (or use PORT env)
+const port = parseInt(process.env.PORT, 10) || 8088;
 
-// chạy server
 app.listen(port, () => {
     console.log("Backend Nodejs is running on the port : " + port);
 });

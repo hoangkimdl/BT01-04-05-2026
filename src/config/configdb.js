@@ -1,9 +1,9 @@
 import { Sequelize } from 'sequelize';
 
 const sequelize = new Sequelize(
-    'node_fulltask',
+    'bt01',
     'root',
-    '1234567@',
+    '123456',
     {
         host: 'localhost',
         dialect: 'mysql',
